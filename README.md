@@ -2,7 +2,7 @@
 
 Advanced Lua & Luau Obfuscator for Roblox.
 
-Developed by ALFzxzzz Hub.
+Developed by ALFzxzzz 
 
 ## Features
 - Multiple obfuscation modes
