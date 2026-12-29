@@ -116,15 +116,15 @@ fn parse() -> Args {
     while let Some(option) = it.next() {
         match option.as_str() {
             "-h" | "--help" => {
-                println!("RealObfuscator {VERSION}\n\n{HELP}");
+                println!("ALFzxzzz Obfuscator {VERSION}\n\n{HELP}");
                 process::exit(0)
             }
             "--help-all" => {
-                println!("RealObfuscator {VERSION}\n\n{HELP}{EXTRA}");
+                println!("ALFzxzzz Obfuscator {VERSION}\n\n{HELP}{EXTRA}");
                 process::exit(0)
             }
             "-V" | "--version" => {
-                println!("RealObfuscator {VERSION}");
+                println!("ALFzxzzz Obfuscator {VERSION}");
                 process::exit(0)
             }
             "-o" | "--output" => args.output = Some(value(&mut it, &option).into()),
